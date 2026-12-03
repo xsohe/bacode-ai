@@ -17,7 +17,7 @@ A fully offline, streaming-capable AI chat UI powered by **Ollama Deepseek-r1 (1
 
   <img src="./public/images/onboarding-page.png" alt="Click to preview" />
 
-- Chat
+- Chating
 
   <img src="./public/images/chat-page.png" alt="Click to preview" />
 
