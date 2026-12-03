@@ -78,7 +78,7 @@ yarn dev
 ### 4. Download the model deepseek-r1
 
 ```bash
-visit: https://ollama.com/library/deepseek-r1
+link: https://ollama.com/library/deepseek-r1
 ```
 
 ### 5. Check and Run the model in terminal after download/install
